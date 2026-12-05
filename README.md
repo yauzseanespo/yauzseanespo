@@ -1,16 +1,47 @@
-## Hi there 👋
+# Muhammed Yavuz Uzun
 
-<!--
-**yauzseanespo/yauzseanespo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Endüstriyel Otomasyon & Gömülü Sistemler Geliştiricisi | Düşük Seviyeli Yazılım Mühendisliği Odaklı**
 
-Here are some ideas to get you started:
+Fiziksel donanımlar, endüstriyel kontrol sistemleri ve güvenlik odaklı dayanıklı yazılım mimarileri arasında köprü kurmaya odaklanıyorum. Hem saha elektrik tesisatı montajında hem de modern sistem programlamada pratik tecrübeye sahibim.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![GitHub](https://img.shields.io/badge/GitHub-yauzseanespo-181717?style=for-the-badge&logo=github)](https://github.com/yauzseanespo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bağlantı_Kur-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yauzseanespo)
+
+---
+
+### Teknik Yetkinlikler
+
+* **Sistem ve Uygulama Dilleri:**
+  ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
+  ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+  ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+  ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+  ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+  ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+
+* **Gömülü Sistemler ve Endüstriyel Otomasyon:**
+  ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+  ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+  `PLC Ladder Diyagramı (TON/TOF)` `Sensör Entegrasyonu` `Pertinaks Prototipleme`
+
+* **Sistem Ortamları ve Güvenlik:**
+  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+  ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+  `Özel Şifreleme Algoritmaları` `Ağ Tünelleme` `CLI Araçları`
+
+---
+
+### Öne Çıkan Projeler
+
+* **[EdgeGuard](https://github.com/yauzseanespo)** — *ESP32, C++, Sensör Entegrasyonu*
+  * Elektrik motorları için geliştirilmiş kestirimci bakım sistemi. Donanım arızası oluşmadan önce otomatik güç kesintisi tetiklemek amacıyla gerçek zamanlı sıcaklık ve titreşim (GY-291) anomalilerini izler.
+* **[bluetooth_chat](https://github.com/yauzseanespo/bluetooth_chat)** — *Rust, Kotlin, BLE*
+  * Uçtan uca şifreleme ve otomatik testler için donanımdan bağımsız `MockAdapter` mimarisi sunan, masaüstü ve Android uyumlu çapraz platform Bluetooth Low Energy (BLE) mesajlaşma uygulaması.
+* **[ephemeral-cipher-tunnel](https://github.com/yauzseanespo)** — *Rust*
+  * Özel kriptografik el sıkışma (handshake) ve simetrik anahtar rotasyonu mekanizmaları içeren, komut satırı (CLI) tabanlı şifreli ağ tünelleme aracı.
+
+---
+
+### Eğitim ve Mesleki Yeterlilikler
+
+* **Önlisans:
