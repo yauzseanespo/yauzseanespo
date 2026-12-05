@@ -5,7 +5,7 @@
 Fiziksel donanımlar, endüstriyel kontrol sistemleri ve güvenlik odaklı dayanıklı yazılım mimarileri arasında köprü kurmaya odaklanıyorum. Hem saha elektrik tesisatı montajında hem de modern sistem programlamada pratik tecrübeye sahibim.
 
 [![GitHub](https://img.shields.io/badge/GitHub-yauzseanespo-181717?style=for-the-badge&logo=github)](https://github.com/yauzseanespo)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bağlantı_Kur-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yauzseanespo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bağlantı_Kur-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammed-yavuz-uzun-047035265?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 
 ---
 
