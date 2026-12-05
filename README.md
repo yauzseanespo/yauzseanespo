@@ -41,7 +41,19 @@ Fiziksel donanımlar, endüstriyel kontrol sistemleri ve güvenlik odaklı dayan
   * Özel kriptografik el sıkışma (handshake) ve simetrik anahtar rotasyonu mekanizmaları içeren, komut satırı (CLI) tabanlı şifreli ağ tünelleme aracı.
 
 ---
+* **Önlisans: Dijital Fabrika Teknolojileri** — *Ankara Üniversitesi (Başkent OSB Meslek Yüksekokulu)*
+  * Odak Alanları: Endüstriyel otomasyon, sensörler ve dönüştürücüler, akıllı üretim sistemleri.
+* **Mesleki ve Teknik Anadolu Lisesi (Yazılım Geliştirme Dalı)** — *19 Mayıs MTAL*
+* **Resmi Mesleki Belgeler (MEB):**
+  * Ustalık Belgesi ve İş Yeri Açma Belgesi
+  * **Saha Deneyimi:** Bina/inşaat elektrik tesisatı, montajı ve saha hasar tespit raporlama süreçlerinde 3+ yıl aktif saha tecrübesi.
 
-### Eğitim ve Mesleki Yeterlilikler
+---
 
-* **Önlisans:
+### GitHub İstatistikleri
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=yauzseanespo&show_icons=true&theme=tokyonight&hide_border=true&locale=tr" alt="GitHub İstatistikleri" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yauzseanespo&layout=compact&theme=tokyonight&hide_border=true&locale=tr" alt="En Çok Kullanılan Diller" height="165" />
+</p>
+
